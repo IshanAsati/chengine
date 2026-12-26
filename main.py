@@ -20,7 +20,7 @@
 			if score > best_score:
 				best_score = score
 		return best_score
-	while board not in bc.CHECKMATE or board not in bc.DRAW:
+	while board not in bc.CHECKMATE and board not in bc.DRAW:
 		if board.turn == bc.WHITE:
 			move = bc.Move.from_uci(input("Enter Move: ")) #get user move
 			if move in board.legal_moves():
